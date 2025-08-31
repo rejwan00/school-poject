@@ -1,0 +1,10 @@
+from django.contrib import admin
+from django.urls import path, include
+urlpatterns=[
+ path('admin/', admin.site.urls),
+ path('accounts/', include('apps.accounts.urls')),
+ path('courses/', include('apps.courses.urls')),
+ path('enrollments/', include('apps.enrollments.urls')),
+ path('dashboard/', include('apps.dashboard.urls')),
+ path('', include('apps.courses.urls')),
+]
